@@ -10,9 +10,16 @@ public class ej13 {
         int mayor=0;
         if(i<matriz.length){
             if(j<matriz[0].length){
-                
+                mayor=numeroMayor(matriz,i,j+1);
+                if(mayor<matriz[i][j]){
+                    mayor=matriz[i][j];
                 }
+            }else{
+                j=0;
+                mayor=numeroMayor(matriz, i+1, j);
             }
         }
+        return mayor;
     }
+    
 }
