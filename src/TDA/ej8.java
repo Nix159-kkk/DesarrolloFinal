@@ -64,7 +64,14 @@ public class ej8 {
                     break;
                 case 4:System.out.println("La empresa tiene "+cantidadActual+" aviones.");
                 break;
-                case 5:
+                case 5:int j=0;
+                        double suma=0;
+                        while(j<cantidadActual){
+                            suma+=aviones[j].getVelPromedio();
+                            j++;
+                        }
+                        System.out.println("Promedio: "+(suma/cantidadActual));
+                break;
                 default:
                     break;
             }
