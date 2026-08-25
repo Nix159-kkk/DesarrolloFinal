@@ -6,35 +6,19 @@ public class ej1 {
         int[] arreglo={1,2,5,7,2,3,4};
     }
     public boolean busquedaSecuencial(int[] arreglo, int valor) {
-    boolean encontrado = false;
-    
-    if (arreglo != null) {
-        int i = 0;
-        while (i < arreglo.length && !encontrado) {
-            if (arreglo[i] == valor) {
-                encontrado = true;
+    boolean encontrado=false;
+    if (arreglo!=null) {
+        int i=0;
+        while(i<arreglo.length&&!encontrado){
+            if(arreglo[i]==valor){
+                encontrado=true;
             }
             i++;
         }
     }
-    
     return encontrado;
 }
-public boolean busquedaSecuencialInversa(int[] arreglo, int valor) {
-    boolean encontrado = false;
-    
-    if (arreglo != null) {
-        int i = arreglo.length - 1;
-        while (i >= 0 && !encontrado) {
-            if (arreglo[i] == valor) {
-                encontrado = true;
-            }
-            i--;
-        }
-    }
-    
-    return encontrado;
-}
+
     public boolean burbuja(int[] arreglo){
         boolean exito=false;
         int i=0,j=0;
@@ -52,6 +36,7 @@ public boolean busquedaSecuencialInversa(int[] arreglo, int valor) {
         }
     return exito;
     }
+
     public boolean burbujaMejorado(int[] arreglo){
         boolean exito=false;
         if(arreglo!=null){
@@ -73,6 +58,7 @@ public boolean busquedaSecuencialInversa(int[] arreglo, int valor) {
         }
         return exito;
     }
+    
     public boolean busquedaBinaria(int[] arreglo,int valor){
         boolean encontrado=false;
         if(arreglo!=null){
@@ -87,11 +73,12 @@ public boolean busquedaSecuencialInversa(int[] arreglo, int valor) {
                 }else{
                     fin=medio-1;
                 }
-
             }
         }
         return encontrado;
     }
+
+    //NO ENTRA
     public boolean insercion(int[] arreglo) {
     boolean exito = false;
     
